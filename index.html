@@ -6,14 +6,14 @@
   <title>Christmas Lucky Wheel 3D — Holiday Gift Exchange Game</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@500;600;700;800&family=Kantumruy+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
   <style>
     :root {
-      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-display: 'Fredoka', 'Inter', cursive, sans-serif;
+      --font-body: 'Inter', 'Kantumruy Pro', system-ui, -apple-system, sans-serif;
+      --font-display: 'Fredoka', 'Kantumruy Pro', 'Inter', cursive, sans-serif;
     }
 
     * {
@@ -1736,7 +1736,7 @@
           let fontSize = count <= 6 ? size * 0.048 : count <= 12 ? size * 0.039 : count <= 20 ? size * 0.029 : size * 0.022;
           fontSize = Math.max(11, Math.min(24, fontSize));
 
-          wheelCtx.font = `700 ${fontSize}px "Fredoka", "Inter", sans-serif`;
+          wheelCtx.font = `700 ${fontSize}px "Fredoka", "Kantumruy Pro", "Inter", sans-serif`;
           let displayLabel = label;
           while (wheelCtx.measureText(displayLabel).width > maxTextWidth && displayLabel.length > 3) {
             displayLabel = displayLabel.slice(0, -1);
